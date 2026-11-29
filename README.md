@@ -138,15 +138,7 @@ As informações dos serviços, pacotes e projetos estão definidas diretamente 
 
 Como o sistema possui finalidade institucional e não conta com funcionalidades de cadastro de usuários, gerenciamento de clientes ou agendamentos, a utilização de um banco de dados próprio não é necessária nesta versão.
 
-## 9. Prototipagem UX/UI
-
-O projeto possui uma proposta visual desenvolvida no Figma, utilizada como referência para a organização e identidade visual das páginas.
-
-**Acessar o protótipo no Figma:**
-
-https://www.figma.com/design/IOREaHstB6h4rabn7a4xN5/BlackLine-Garage?node-id=0-1&t=MAo36ePCvyuatJwV-1
-
-## 10. Desenvolvimento acadêmico
+## 9. Desenvolvimento acadêmico
 
 **Instituição:** Escola de Educação Básica Osvaldo Cruz
 
