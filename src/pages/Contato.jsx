@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import styles from './Contato.module.css'
@@ -26,15 +26,12 @@ function Contato() {
   const [message, setMessage] = useState({ text: '', type: '' })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [phone, setPhone] = useState('')
-  const [selectedService, setSelectedService] = useState('')
+  const [selectedService, setSelectedService] = useState(() => {
+  const params = new URLSearchParams(window.location.search)
+  const serviceParam = params.get('servico')
 
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    const serviceParam = params.get('servico')
-    if (serviceParam && VALID_SERVICES.includes(serviceParam)) {
-      setSelectedService(serviceParam)
-    }
-  }, [])
+  return VALID_SERVICES.includes(serviceParam) ? serviceParam : ''
+})
 
   async function handleSubmit(event) {
     event.preventDefault()
