@@ -23,7 +23,6 @@
   -webkit-font-smoothing: antialiased;
 }
 
-/* ==================== HERO ==================== */
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
@@ -216,7 +215,6 @@
   font-weight: 500;
 }
 
-/* ==================== MÉTRICAS ==================== */
 .statsWrapper {
   grid-column: 1 / -1;
   width: 100%;
@@ -293,7 +291,6 @@
   line-height: 1.45;
 }
 
-/* ==================== SEÇÕES GERAIS ==================== */
 .servicesSection,
 .aboutSection,
 .section {
@@ -352,7 +349,6 @@
   color: #ffffff;
 }
 
-/* ==================== BENTO GRID DE SERVIÇOS (2 + 3) ==================== */
 .servicesGrid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -373,7 +369,6 @@
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Os 2 primeiros cards ocupam metade da tela cada (3 de 6 colunas) */
 .serviceCard:nth-child(1),
 .serviceCard:nth-child(2) {
   grid-column: span 3;
@@ -486,7 +481,6 @@
   transform: translateX(4px);
 }
 
-/* ==================== SOBRE A GARAGEM ==================== */
 .aboutSection {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -639,7 +633,6 @@
   color: #ffffff;
 }
 
-/* ==================== DIFERENCIAIS (4 PILARES) ==================== */
 .resultsHeader {
   flex-direction: column;
   align-items: center;
@@ -770,7 +763,6 @@
   background: #2b85ff;
 }
 
-/* ==================== RESPONSIVO ==================== */
 @media (max-width: 1000px) {
   .hero {
     grid-template-columns: 1fr;

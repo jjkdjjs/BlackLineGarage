@@ -80,7 +80,6 @@ function Projetos() {
     <div className={styles.page}>
       <Header />
       <main>
-        {/* HERO SHOWCASE */}
         <section className={styles.hero}>
           <div className={styles.heroContent}>
             <h1>
@@ -93,7 +92,7 @@ function Projetos() {
 
             <div className={styles.heroActions}>
               <a className={styles.primaryButton} href="/contato?servico=personalizacao">
-                Criar meu projeto <span>↗</span>
+                Criar meu projeto 
               </a>
               <a className={styles.secondaryButton} href="/servicos">
                 Ver catálogo de serviços
@@ -124,7 +123,6 @@ function Projetos() {
           </div>
         </section>
 
-        {/* VITRINE DE PROJETOS COM FILTRO */}
         <section className={styles.projectsSection}>
           <div className={styles.sectionHeader}>
             <h2>Veja o que podemos construir juntos.</h2>
@@ -175,7 +173,6 @@ function Projetos() {
           </div>
         </section>
 
-        {/* O QUE ACOMPANHA CADA PROJETO + ETAPAS */}
         <section className={styles.standardsSection}>
           <div className={styles.sectionHeader}>
             <h2>Como tiramos o seu projeto do papel.</h2>
@@ -222,7 +219,6 @@ function Projetos() {
           </div>
         </section>
 
-        {/* CTA FINAL */}
         <section className={styles.cta}>
           <div>
             <h2>Tem uma ideia para o seu carro?</h2>

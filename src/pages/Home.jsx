@@ -82,7 +82,6 @@ function Home() {
       <Header isHome />
 
       <main>
-        {/* HERO VITRINE */}
         <section id="inicio" className={styles.hero}>
           <div className={styles.heroContent}>
             <h1>
@@ -133,7 +132,6 @@ function Home() {
           </div>
         </section>
 
-        {/* BENTO GRID DE SERVIÇOS (2 DESTAQUES + 3 ESPECIALIDADES) */}
         <section id="servicos" className={styles.servicesSection}>
           <div className={styles.sectionHeader}>
             <h2>Tudo para deixar seu carro do jeito que você imagina.</h2>
@@ -166,7 +164,6 @@ function Home() {
           </div>
         </section>
 
-        {/* SOBRE A GARAGEM */}
         <section id="sobre" className={styles.aboutSection}>
           <div className={styles.aboutImage}>
             <img
@@ -211,7 +208,6 @@ function Home() {
           </div>
         </section>
 
-        {/* DIFERENCIAIS */}
         <section id="projetos" className={styles.section}>
           <div className={`${styles.sectionHeader} ${styles.resultsHeader}`}>
             <h2>Mais do que um serviço. Um cuidado completo.</h2>

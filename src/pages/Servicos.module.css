@@ -32,7 +32,7 @@
 
   min-height: 100vh;
   overflow-x: hidden;
-  overflow-x: clip; /* clip não quebra position: sticky */
+  overflow-x: clip;
   background-color: var(--bg);
   background-image:
     radial-gradient(ellipse 65% 40% at 85% 6%, rgba(29, 127, 255, 0.16), transparent 60%),
@@ -62,14 +62,12 @@
   text-wrap: pretty;
 }
 
-/* Foco visível para teclado */
 .page a:focus-visible,
 .page button:focus-visible {
   outline: 2px solid var(--accent-2);
   outline-offset: 3px;
 }
 
-/* Reflexo metálico superior compartilhado */
 .featuredCard::before,
 .serviceCard::before,
 .packageCard::before,
@@ -85,7 +83,6 @@
   z-index: 2;
 }
 
-/* Divisória suave entre seções (substitui o border-top seco) */
 .packagesSection::before,
 .faqSection::before {
   content: "";
@@ -97,9 +94,6 @@
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
 }
 
-/* =====================================================
-   HERO
-   ===================================================== */
 .heroSection {
   padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 5vw, 64px);
 }
@@ -116,17 +110,6 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-}
-
-/* Barra de acento acima do título */
-.heroMain h1::before {
-  content: "";
-  display: block;
-  width: 56px;
-  height: 3px;
-  margin: 0 auto 24px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
 }
 
 .heroMain h1 {
@@ -199,9 +182,6 @@
   line-height: 1.5;
 }
 
-/* =====================================================
-   CATÁLOGO DE SERVIÇOS
-   ===================================================== */
 .servicesSection {
   padding: 8px 0 var(--section-y);
 }
@@ -236,7 +216,6 @@
   text-transform: uppercase;
 }
 
-/* ---------- Card 01 em destaque ---------- */
 .featuredCard {
   position: relative;
   display: grid;
@@ -332,7 +311,6 @@
   font-weight: 600;
 }
 
-/* ---------- Grade 2x2 (serviços 02 a 05) ---------- */
 .servicesGrid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -412,7 +390,6 @@
   line-height: 1.66;
 }
 
-/* Rodapé dos cards: sempre alinhado na base, independente do texto */
 .cardFooter {
   display: flex;
   align-items: center;
@@ -448,9 +425,6 @@
   transform: translateX(4px);
 }
 
-/* =====================================================
-   COMBOS E PACOTES
-   ===================================================== */
 .packagesSection {
   position: relative;
   padding: var(--section-y) 0;
@@ -635,7 +609,6 @@
   filter: brightness(1.1);
 }
 
-/* Desktop: topo, lista e botão alinhados lado a lado entre os 3 cards */
 @media (min-width: 1025px) {
   @supports (grid-template-rows: subgrid) {
     .packagesGrid {
@@ -651,9 +624,6 @@
   }
 }
 
-/* =====================================================
-   ETAPAS DE ATENDIMENTO
-   ===================================================== */
 .assuranceSection {
   padding-bottom: var(--section-y);
 }
@@ -715,9 +685,6 @@
   line-height: 1.6;
 }
 
-/* =====================================================
-   FAQ
-   ===================================================== */
 .faqSection {
   position: relative;
   padding: var(--section-y) 0 calc(var(--section-y) + 16px);
@@ -883,9 +850,6 @@
   }
 }
 
-/* =====================================================
-   RESPONSIVO
-   ===================================================== */
 @media (max-width: 1024px) {
   .heroGrid,
   .featuredCard,
@@ -893,7 +857,6 @@
     grid-template-columns: 1fr;
   }
 
-  /* Painel do hero vira linha com 2 cards iguais */
   .featuredImage {
     min-height: 260px;
   }
@@ -970,7 +933,6 @@
   }
 }
 
-/* Respeita quem prefere menos movimento */
 @media (prefers-reduced-motion: reduce) {
   .page *,
   .page *::before,

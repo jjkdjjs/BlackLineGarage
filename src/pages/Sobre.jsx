@@ -88,7 +88,6 @@ function Sobre() {
     <div className={styles.page}>
       <Header />
       <main>
-        {/* HERO EDITORIAL ASSIMÉTRICO */}
         <section className={styles.hero}>
           <div className={styles.heroContent}>
             <h1>
@@ -123,7 +122,6 @@ function Sobre() {
           </div>
         </section>
 
-        {/* LINHA DO TEMPO DA GARAGEM */}
         <section className={styles.timelineSection}>
           <div className={styles.sectionIntro}>
             <h2>Uma década evoluindo a forma de cuidar de carros.</h2>
@@ -140,7 +138,6 @@ function Sobre() {
           </div>
         </section>
 
-        {/* BENTO GRID: NÚMEROS + PILARES */}
         <section className={styles.bentoSection}>
           <div className={styles.sectionIntro}>
             <h2>O que faz o nosso trabalho ser diferente.</h2>
@@ -187,7 +184,6 @@ function Sobre() {
           </div>
         </section>
 
-        {/* BASTIDORES: ESTRUTURA + MÉTODO EM LINHA VERTICAL */}
         <section className={styles.workshopSection}>
           <div className={styles.workshopGrid}>
             <div className={styles.studioColumn}>
@@ -237,7 +233,6 @@ function Sobre() {
           </div>
         </section>
 
-        {/* EQUIPE & MARCAS HOMOLOGADAS */}
         <section className={styles.teamSection}>
           <div className={styles.sectionIntro}>
             <h2>Quem coloca a mão no seu projeto.</h2>
@@ -284,7 +279,6 @@ function Sobre() {
           </div>
         </section>
 
-        {/* MANIFESTO & COMPROMISSO DA GARAGEM */}
         <section className={styles.manifestoSection}>
           <div className={styles.sectionIntro}>
             <h2>Não entregamos volume. Entregamos padrão de estúdio.</h2>

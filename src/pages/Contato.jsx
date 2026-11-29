@@ -83,7 +83,6 @@ function Contato() {
       <Header />
 
       <main>
-        {/* BLOCO SUPERIOR: APRESENTAÇÃO + FORMULÁRIO NIVELADOS */}
         <section
           id="contato"
           className={styles.contactSection}
@@ -126,10 +125,10 @@ function Contato() {
 
             <div className={styles.introFooter}>
               <a className={styles.secondaryLink} href="/servicos">
-                Ver catálogo de serviços <span aria-hidden="true">↗</span>
+                Ver catálogo de serviços
               </a>
               <a className={styles.secondaryLink} href="/projetos">
-                Explorar projetos <span aria-hidden="true">↗</span>
+                Explorar projetos
               </a>
             </div>
           </div>
@@ -237,7 +236,6 @@ function Contato() {
           </div>
         </section>
 
-        {/* BLOCO INFERIOR: LOCALIZAÇÃO E MAPA ALINHADOS NA LARGURA TOTAL */}
         <section
           className={styles.locationSection}
           aria-labelledby="location-title"
@@ -264,7 +262,7 @@ function Contato() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Abrir rota no Google Maps <span aria-hidden="true">↗</span>
+                Abrir rota no Google Maps
               </a>
             </div>
 

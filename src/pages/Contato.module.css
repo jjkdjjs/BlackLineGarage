@@ -20,7 +20,6 @@
   -webkit-font-smoothing: antialiased;
 }
 
-/* ==================== SEÇÃO PRINCIPAL (2 COLUNAS NIVELADAS) ==================== */
 .contactSection {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -138,7 +137,6 @@
   transform: translate(2px, -2px);
 }
 
-/* ==================== CARD DO FORMULÁRIO ==================== */
 .formCard {
   position: relative;
   display: flex;
@@ -327,7 +325,6 @@
   color: #f87171;
 }
 
-/* ==================== SEÇÃO DE LOCALIZAÇÃO E MAPA ==================== */
 .locationSection {
   width: 100%;
   max-width: 1320px;
@@ -464,7 +461,6 @@
   filter: invert(92%) hue-rotate(180deg) contrast(92%) saturate(85%);
 }
 
-/* ==================== RESPONSIVO ==================== */
 @media (max-width: 1000px) {
   .contactSection {
     grid-template-columns: 1fr;

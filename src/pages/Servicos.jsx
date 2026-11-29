@@ -150,7 +150,6 @@ function Servicos() {
       <Header />
 
       <main>
-        {/* HERO ALINHADO EM DUAS COLUNAS NIVELADAS */}
         <section className={styles.heroSection}>
           <div className={styles.container}>
             <div className={styles.heroGrid}>
@@ -178,10 +177,8 @@ function Servicos() {
           </div>
         </section>
 
-        {/* CATÁLOGO DE SERVIÇOS (1 DESTAQUE + GRID 2x2 SIMÉTRICO) */}
         <section className={styles.servicesSection}>
           <div className={styles.container}>
-            {/* Serviço 01 em destaque */}
             <article className={styles.featuredCard}>
               <div className={styles.featuredImage}>
                 <img src={featuredService.image} alt={featuredService.title} />
@@ -209,7 +206,6 @@ function Servicos() {
               </div>
             </article>
 
-            {/* Serviços 02 a 05 alinhados em grade 2x2 */}
             <div className={styles.servicesGrid}>
               {services.map((service) => (
                 <article className={styles.serviceCard} key={service.title}>
@@ -237,7 +233,6 @@ function Servicos() {
           </div>
         </section>
 
-        {/* COMBOS E PACOTES */}
         <section className={styles.packagesSection}>
           <div className={styles.container}>
             <div className={styles.sectionHeader}>
@@ -272,7 +267,7 @@ function Servicos() {
                   </ul>
 
                   <a href={`/contato?servico=${pkg.slug}`}>
-                    Cotar este pacote <span aria-hidden="true">↗</span>
+                    Cotar este pacote
                   </a>
                 </article>
               ))}
@@ -280,7 +275,6 @@ function Servicos() {
           </div>
         </section>
 
-        {/* ETAPAS DE ATENDIMENTO */}
         <section className={styles.assuranceSection}>
           <div className={styles.container}>
             <div className={styles.assuranceBox}>
@@ -295,7 +289,6 @@ function Servicos() {
           </div>
         </section>
 
-        {/* DÚVIDAS FREQUENTES INTERATIVAS */}
         <section className={styles.faqSection}>
           <div className={styles.container}>
             <div className={styles.faqLayout}>
@@ -313,7 +306,7 @@ function Servicos() {
                     recomendação técnica.
                   </span>
                   <a href="/contato">
-                    Falar com consultor <span aria-hidden="true">↗</span>
+                    Falar com consultor
                   </a>
                 </div>
               </div>

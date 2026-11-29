@@ -17,7 +17,6 @@ function Footer() {
       </div>
 
       <div className={styles.footerInner}>
-        {/* PALCO DE DESTAQUE DO SHOWROOM */}
         <div className={styles.showroomStage}>
           <div className={styles.stageText}>
             <h2>
@@ -30,7 +29,7 @@ function Footer() {
 
             <div className={styles.stageActions}>
               <a href="/contato" className={styles.primaryCta}>
-                Agendar avaliação <span aria-hidden="true">↗</span>
+                Agendar avaliação
               </a>
               <span className={styles.locationBadge}>
                 <i aria-hidden="true" />
@@ -46,7 +45,6 @@ function Footer() {
           </div>
         </div>
 
-        {/* COLUNAS ARQUITETÔNICAS */}
         <div className={styles.footerGrid}>
           <div className={styles.brandCol}>
             <a className={styles.footerBrand} href="/" aria-label="BlackLine Garage — início">
@@ -95,7 +93,6 @@ function Footer() {
           </div>
         </div>
 
-        {/* BARRA FINAL */}
         <div className={styles.footerBottom}>
           <span>© {currentYear} BlackLine Garage. Todos os direitos reservados.</span>
           <a href="#topo" onClick={handleScrollTop}>
